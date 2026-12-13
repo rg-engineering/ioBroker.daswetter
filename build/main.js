@@ -78,7 +78,7 @@ class DasWetter extends utils.Adapter {
                     city: this.config.locations[l].city,
                     bundesland: this.config.locations[l].bundesland,
                     language: this.language,
-                    dateFormat: this.dateFormat,
+                    dateFormat: this.dateFormat ?? "YYMMDD",
                     parseTimeout: this.config.parseTimeout,
                     useDailyForecast: this.config.locations[l].useDailyForecast,
                     useHourlyForecast: this.config.locations[l].useHourlyForecast,
