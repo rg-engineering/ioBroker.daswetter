@@ -234,15 +234,16 @@ export default function MainSettings(props: SettingsProps): React.JSX.Element {
                     //console.log("MainSettings onChange native: " + JSON.stringify(native));
 
                     //Daten kopieren
+                    if (params != null) {
+                        native.locations = params.locations;
+                        native.ApiKey = params.ApiKey;
+                        native.parseInterval = params.parseInterval;
+                        native.parseTimeout = params.parseTimeout;
+                        native.CopyCurrentHour = params.CopyCurrentHour;
+                        native.DecimalPlaces4Temps = params.DecimalPlaces4Temps;
 
-                    native.locations = params.locations;
-                    native.ApiKey = params.ApiKey;
-                    native.parseInterval = params.parseInterval;
-                    native.parseTimeout = params.parseTimeout;
-                    native.CopyCurrentHour = params.CopyCurrentHour;
-                    native.DecimalPlaces4Temps = params.DecimalPlaces4Temps;
-                    
-                    props.changeNative(native);
+                        props.changeNative(native);
+                    }
                 }}
                 //data={props.native.params}
                 data={props.native}
