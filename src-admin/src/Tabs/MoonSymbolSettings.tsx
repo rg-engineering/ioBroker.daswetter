@@ -1,7 +1,7 @@
+/* eslint-disable prettier/prettier */
 /* eslint-disable prefer-template */
 /* eslint-disable quote-props */
-/* eslint-disable prettier/prettier */
-import React, { useEffect, useState } from 'react';
+import React from 'react';
 import type { AdminConnection, IobTheme, ThemeName, ThemeType } from '@iobroker/gui-components';
 import type { DasWetterAdapterConfig } from "../types";
 
@@ -31,7 +31,7 @@ export default function MoonSymbolSettings(props: SettingsProps): React.JSX.Elem
         CustomPath: string,
         IconType: number,
         PNGSize: number
-    ) => {
+    ): void => {
         const newNative = { ...props.native };
         newNative.MoonIconSet = IconSet;
         newNative.MoonCustomPath = CustomPath;

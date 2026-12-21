@@ -1,21 +1,19 @@
+/* eslint-disable prettier/prettier */
 /* eslint-disable prefer-template */
 /* eslint-disable quote-props */
-/* eslint-disable prettier/prettier */
 import React, { useEffect, useState } from 'react';
-import type { AdminConnection } from '@iobroker/gui-components';
-import { I18n } from '@iobroker/gui-components';
+import { I18n, type AdminConnection } from '@iobroker/gui-components';
 
-import type { SelectChangeEvent } from '@mui/material';
+import { useTheme } from '@mui/material/styles';
 
 import type { SymbolDescription } from "../types";
 
 import {
+    type SelectChangeEvent,
     FormControl,
     InputLabel,
     Select,
     MenuItem,
-    FormControlLabel,
-    Checkbox,
     TextField
 } from '@mui/material';
 
@@ -40,6 +38,7 @@ interface SettingsProps {
 }
 
 export default function SymbolSettings(props: SettingsProps): React.JSX.Element {
+    const theme = useTheme();
 
     // Initiale Werte: erst aus props.native, dann aus Einzelprops, sonst Defaults
     const [IconSet, setIconSet] = useState<number>(() =>  props.IconSet ?? 1);
@@ -52,12 +51,14 @@ export default function SymbolSettings(props: SettingsProps): React.JSX.Element 
 
     
 
-    // Lädt Dateien aus dem Adapter-Ordner
-    const loadIconFiles = async (): Promise<void> => {
+    // Effekte: initial und bei Änderungen relevanter States
+    useEffect(() => {
+        let cancelled = false;
+
         let basePath = '';
         if (IconSet !== 99) {
             basePath = `${props.basepath}${IconSet}/`;
-            if (IconType==1) {
+            if (IconType == 1) {
                 basePath += 'png/';
                 if (PNGSize === 1) {
                     basePath += '28x28';
@@ -75,52 +76,51 @@ export default function SymbolSettings(props: SettingsProps): React.JSX.Element 
                 : `${props.basepath}1/svg`;
         }
 
-        try {
-            // eslint-disable-next-line no-console
-            //console.log(`adapter.${props.adapterName}`);
-            const entries = await props.socket.readDir(`${props.adapterName}.admin`, basePath);
+        const loadIconFiles = async (): Promise<void> => {
+            try {
+                const entries = await props.socket.readDir(`${props.adapterName}.admin`, basePath);
 
-            let ext = '.png';
-            if (IconType==1) {
-                ext = '.png';
-            } else if (IconType == 2) {
-                ext = '.svg';
-            } else if (IconType == 3) {
-                ext = '.gif';
-            }
+                if (cancelled) {
+                    return;
+                }
 
-            const svgs = entries
-                .filter(e => !e.isDir && e.file?.endsWith(ext))
-                .sort((a, b) =>
-                    a.file.localeCompare(b.file, undefined, { numeric: true, sensitivity: 'base' })
-                )
-                .map(e => `${basePath}/${e.file}`);
+                let ext = '.png';
+                if (IconType == 1) {
+                    ext = '.png';
+                } else if (IconType == 2) {
+                    ext = '.svg';
+                } else if (IconType == 3) {
+                    ext = '.gif';
+                }
 
-            // eslint-disable-next-line no-console
-            console.log(`Loaded ${svgs.length} icons from ${basePath}`);
-            // eslint-disable-next-line no-console
-            //console.log(svgs);
-            setIconFiles(svgs);
+                const svgs = entries
+                    .filter(e => !e.isDir && e.file?.endsWith(ext))
+                    .sort((a, b) =>
+                        a.file.localeCompare(b.file, undefined, { numeric: true, sensitivity: 'base' })
+                    )
+                    .map(e => `${basePath}/${e.file}`);
 
-        } catch (err) {
-            // eslint-disable-next-line no-console
-            console.error(`Failed to load icons from ${basePath}`, err);
-            setIconFiles([]);
-        }
-    };
-
-    // Effekte: initial und bei Änderungen relevanter States
-    useEffect(() => {
-        loadIconFiles()
-            .catch(err => {
                 // eslint-disable-next-line no-console
-                console.error(err);
-            });
-        // eslint-disable-next-line react-hooks/exhaustive-deps
-    }, [IconSet, CustomPath, IconType, PNGSize, props.basepath, props.adapterName]);
+                console.log(`Loaded ${svgs.length} icons from ${basePath}`);
+                setIconFiles(svgs);
+            } catch (err) {
+                if (!cancelled) {
+                    // eslint-disable-next-line no-console
+                    console.error(`Failed to load icons from ${basePath}`, err);
+                    setIconFiles([]);
+                }
+            }
+        };
+
+        void loadIconFiles();
+
+        return () => {
+            cancelled = true;
+        };
+    }, [IconSet, CustomPath, IconType, PNGSize, props.basepath, props.adapterName, props.socket]);
 
     // Handler: ändern lokalen State + Parent informieren (wenn vorhanden)
-    const handleChangeSymbol = (event: SelectChangeEvent<number>) => {
+    const handleChangeSymbol = (event: SelectChangeEvent<number>) : void => {
         const value = Number(event.target.value);
         setIconSet(value);
 
@@ -128,7 +128,7 @@ export default function SymbolSettings(props: SettingsProps): React.JSX.Element 
         props.onChange(value, CustomPath, IconType, PNGSize);
     };
 
-    const handleChangeIconType = (event: SelectChangeEvent<number>) => {
+    const handleChangeIconType = (event: SelectChangeEvent<number>) : void => {
         const value = Number(event.target.value);
         setIconType(value);
 
@@ -145,7 +145,7 @@ export default function SymbolSettings(props: SettingsProps): React.JSX.Element 
         props.onChange(IconSet, value, IconType, PNGSize);
     };
 
-    const handleChangePNGSize = (event: SelectChangeEvent<number>) => {
+    const handleChangePNGSize = (event: SelectChangeEvent<number>) :void => {
         const value = Number(event.target.value);
         setPNGSize(value);
 
@@ -248,7 +248,7 @@ export default function SymbolSettings(props: SettingsProps): React.JSX.Element 
 
             <div style={{ marginTop: 12, display: 'flex', flexWrap: 'wrap', gap: 8, alignItems: 'center' }}>
                 {iconFiles.length === 0 ? (
-                    <div style={{ color: '#888' }}>{I18n.t('no_icons_found')}</div>
+                    <div style={{ color: theme.palette.text.secondary }}>{I18n.t('no_icons_found')}</div>
                 ) : (
                     iconFiles.map((src) => {
                         // dateiname extrahieren (letzter Pfadteil)
@@ -271,7 +271,7 @@ export default function SymbolSettings(props: SettingsProps): React.JSX.Element 
                             <div key={src} style={{ display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
                                 {/* Beschreibung oberhalb des Bildes anzeigen, falls vorhanden */}
                                 {description ? (
-                                    <div style={{ maxWidth: 120, fontSize: 12, color: '#444', textAlign: 'center', wordBreak: 'break-all', marginBottom: 6 }}>
+                                    <div style={{ maxWidth: 120, fontSize: 12, color: theme.palette.text.primary, textAlign: 'center', wordBreak: 'break-all', marginBottom: 6 }}>
                                         {description}
                                     </div>
                                 ) : (
@@ -281,9 +281,11 @@ export default function SymbolSettings(props: SettingsProps): React.JSX.Element 
                                     src={src}
                                     alt={src}
                                     style={{ width: 48, height: 48, objectFit: 'contain', border: '1px solid #ccc', padding: 4, background: '#fff' }}
-                                    onError={(e) => { (e.currentTarget as HTMLImageElement).style.display = 'none'; }}
+                                    onError={(e) => {
+                                        (e.currentTarget).style.display = 'none';
+                                    }}
                                 />
-                                <div style={{ maxWidth: 120, fontSize: 11, color: '#666', textAlign: 'center', wordBreak: 'break-all' }}>{src}</div>
+                                <div style={{ maxWidth: 120, fontSize: 11, color: theme.palette.text.secondary, textAlign: 'center', wordBreak: 'break-all' }}>{src}</div>
                             </div>
                         );
                     })

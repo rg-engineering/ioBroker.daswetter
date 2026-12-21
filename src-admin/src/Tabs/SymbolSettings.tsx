@@ -1,7 +1,7 @@
+/* eslint-disable prettier/prettier */
 /* eslint-disable prefer-template */
 /* eslint-disable quote-props */
-/* eslint-disable prettier/prettier */
-import React, { useEffect, useState } from 'react';
+import React from 'react';
 import type { AdminConnection, IobTheme, ThemeName, ThemeType } from '@iobroker/gui-components';
 import type { DasWetterAdapterConfig, SymbolDescription } from "../types";
 
@@ -32,7 +32,7 @@ export default function SymbolSettings(props: SettingsProps): React.JSX.Element 
         CustomPath: string,
         IconType: number,
         PNGSize: number
-    ) => {
+    ):void => {
         const newNative = { ...props.native };
         newNative.IconSet = IconSet;
         newNative.CustomPath = CustomPath;

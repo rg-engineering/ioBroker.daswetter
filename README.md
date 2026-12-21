@@ -79,6 +79,11 @@ A [widget for Vis-2](https://github.com/rg-engineering/ioBroker.vis-2-widgets-we
   Placeholder for the next version (at the beginning of the line):
   ### **WORK IN PROGRESS**
 -->
+
+### **WORK IN PROGRESS**
+* (René) dependency updates
+* (René) fixed some lint reported problems in admin
+
 ### 4.6.1 (2026-10-11)
 * (René) bug fix see issue #631: wrong type of data point LastDownloadTime
 

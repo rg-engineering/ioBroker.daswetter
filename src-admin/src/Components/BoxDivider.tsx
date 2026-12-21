@@ -1,16 +1,13 @@
+/* eslint-disable prettier/prettier */
 /* eslint-disable prefer-template */
 /* eslint-disable quote-props */
-/* eslint-disable prettier/prettier */
 import React from 'react';
 
 import {
     Box,
 
 } from '@mui/material';
-import { I18n } from '@iobroker/gui-components';
-import type {
-    IobTheme,
-} from '@iobroker/gui-components';
+import { I18n, type IobTheme } from '@iobroker/gui-components';
 
 
 
