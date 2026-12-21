@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "daswetter",
-    "version": "4.6.1",
+    "version": "4.6.2",
     "news": {
+      "4.6.2": {
+        "en": "dependency updates\nfixed some lint reported problems in admin",
+        "de": "Updates zu Abhängigkeiten\nLint meldete Probleme im Admin",
+        "ru": "обновления зависимостей\nисправлены некоторые проблемы в админке, о которых сообщали lint",
+        "pt": "atualizações de dependência\ncorrigiu alguns problemas no admin",
+        "nl": "updates van de afhankelijkheid\nenkele door lint gerapporteerde problemen opgelost in de admin",
+        "fr": "mises à jour de dépendance\na corrigé des problèmes signalés en admin",
+        "it": "novità sulle dipendenze\nrisolto alcuni problemi segnalati in admin",
+        "es": "actualizaciones de dependencias\nsolucionó algunos problemas de lint en admin",
+        "pl": "aktualizacje zależności\nnaprawiono niektóre problemy zgłaszane w administratorze",
+        "uk": "оновлення залежностей\nвиправлено деякі проблеми, про які повідомлялося про lint в адміністраторі",
+        "zh-cn": "依赖项更新\n修复了管理员中一些 lint 报告的问题"
+      },
       "4.6.1": {
         "en": "bug fix see issue #631: wrong type of data point LastDownloadTime",
         "de": "Bugfix siehe Problem #631: Falscher Datenpunkt LastDownloadTime",
@@ -80,19 +93,6 @@
         "pl": "Adapter wymaga node.js > = 22\npatrz numer 534: naprawianie błędów dla bieżącej godziny: czas kończy się w okresie prognozowania\nzob. numer 515: miejsca dziesiętne dla temperatury adjowalnej od 0 do 2 w admin\nzobacz wydanie 515: dodaj punkt danych, aby pokazać ostatni raz, kiedy dane zostały pobrane z serwera",
         "uk": "Адаптер вимагає node.js >= 22 тепер\nпереглянути питання 534: виправлення помилок за поточну годину: час закінчується в період прогнозування\nпереглянути проблему 515: десяткові місця для підвищення температури між 0 і 2 в адмінці\nпереглянути номер 515: додати точку даних, щоб показати останні час, коли дані було завантажено з сервера",
         "zh-cn": "适配器需要节点.js 现在22\n参见第534期:当前时间的错误修正:预测时间结束\n参见第 515 期: 管理中0至2 之间的温度辅助性小数位数\n参见第 515 期: 添加一个数据点以显示上次从服务器下载数据的时间"
-      },
-      "4.5.3": {
-        "en": "solved lint errors and warnings based on adapter checker\ndependency updates and fixes based on adapter checker recommendations",
-        "de": "gelöste flutfehler und warnungen basierend auf adapter-checker\nabhängigkeitsaktualisierungen und korrekturen basierend auf adapter-checker-empfehlungen",
-        "ru": "решенные ошибки и предупреждения на основе проверки адаптера\nобновления и исправления зависимостей на основе рекомендаций проверки адаптера",
-        "pt": "resolveu erros de fiapo e avisos com base no verificador do adaptador\natualizações e correções de dependência com base nas recomendações do verificador de adaptadores",
-        "nl": "opgelost pluisfouten en waarschuwingen op basis van adaptercontrole\nafhankelijkheid updates en fixes op basis van adapter controleer aanbevelingen",
-        "fr": "résolution d'erreurs de linte et d'avertissements sur la base d'un vérificateur d'adaptateur\nmises à jour et corrections de dépendance basées sur les recommandations de l'adaptateur checker",
-        "it": "errori e avvertenze lint risolti basati sull'adattatore checker\naggiornamenti e correzioni di dipendenza in base alle raccomandazioni dell'adattatore",
-        "es": "solucionado errores de lint y advertencias basadas en el control de adaptador\nactualizaciones y correcciones de dependencia basadas en las recomendaciones de la ficha del adaptador",
-        "pl": "rozwiązane błędy lintu i ostrzeżenia oparte na sprawdzaczu adaptera\naktualizacje zależności i poprawki oparte na zaleceniach kontrolera adaptera",
-        "uk": "вирішені помилки і попередження на основі перевірки адаптера\nоновлення залежностей та виправлення на основі рекомендацій перевірки адаптера",
-        "zh-cn": "根据适配器检查器解决了提示错误和警告\n根据适配器检查器建议进行依赖性更新和修正"
       }
     },
     "titleLang": {

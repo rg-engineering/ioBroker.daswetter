@@ -79,8 +79,7 @@ A [widget for Vis-2](https://github.com/rg-engineering/ioBroker.vis-2-widgets-we
   Placeholder for the next version (at the beginning of the line):
   ### **WORK IN PROGRESS**
 -->
-
-### **WORK IN PROGRESS**
+### 4.6.2 (2026-12-21)
 * (René) dependency updates
 * (René) fixed some lint reported problems in admin
 
@@ -99,9 +98,6 @@ A [widget for Vis-2](https://github.com/rg-engineering/ioBroker.vis-2-widgets-we
 
 ### 4.5.9 (2026-07-05)
 * (René) dependency updates and translations
-
-### 4.5.6 (2026-06-17)
-* (René) see issue #574 and #571: state roles adapted
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 
