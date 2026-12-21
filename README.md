@@ -79,8 +79,7 @@ A [widget for Vis-2](https://github.com/rg-engineering/ioBroker.vis-2-widgets-we
   Placeholder for the next version (at the beginning of the line):
   
 -->
-
-### **WORK IN PROGRESS**
+### 4.6.3 (2026-12-21)
 * (René) dependency updates
 
 ### 4.6.2 (2026-12-21)
@@ -99,9 +98,6 @@ A [widget for Vis-2](https://github.com/rg-engineering/ioBroker.vis-2-widgets-we
 ### 4.5.10 (2026-09-12)
 * (René) dependency updates
 * (René) some bug fixes based on adapter checker recommendations
-
-### 4.5.9 (2026-07-05)
-* (René) dependency updates and translations
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 

@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "daswetter",
-    "version": "4.6.2",
+    "version": "4.6.3",
     "news": {
+      "4.6.3": {
+        "en": "dependency updates",
+        "de": "Updates zu Abhängigkeiten",
+        "ru": "обновления зависимостей",
+        "pt": "atualizações de dependência",
+        "nl": "updates van de afhankelijkheid",
+        "fr": "mises à jour de dépendance",
+        "it": "novità sulle dipendenze",
+        "es": "actualizaciones de dependencias",
+        "pl": "aktualizacje zależności",
+        "uk": "оновлення залежностей",
+        "zh-cn": "依赖项更新"
+      },
       "4.6.2": {
         "en": "dependency updates\nfixed some lint reported problems in admin",
         "de": "Updates zu Abhängigkeiten\nLint meldete Probleme im Admin",
@@ -80,19 +93,6 @@
         "pl": "zobacz problem nr 574 i 571: dostosowane role państwowe",
         "uk": "див. випуск №574 та №571: адаптовані ролі штатів",
         "zh-cn": "参见问题 #574 和 #571：状态角色调整"
-      },
-      "4.5.4": {
-        "en": "Adapter requires node.js >= 22 now\nsee issue 534: bug fix for current hour: time ends at forecast period\nsee issue 515: decimal places for temperature adjusable between 0 and 2 in admin\nsee issue 515: add a datapoint to show last time when data was downloaded from server",
-        "de": "Adapter benötigt node.js >= 22 jetzt\nsiehe ausgabe 534: fehlerbehebung für aktuelle stunde: zeit endet bei prognosezeit\nsiehe ausgabe 515: dezimalstellen für temperatur zwischen 0 und 2 in admin\nsiehe ausgabe 515: fügen sie zum letzten mal einen datenpunkt hinzu, wenn die daten vom server heruntergeladen wurden",
-        "ru": "Адаптер требует node.js >= 22 сейчас\nпроблема 534: исправление ошибок для текущего часа: время заканчивается в прогнозируемом периоде\nсм. выпуск 515: десятичные места для температуры, адъюгируемой между 0 и 2 в админ\nпроблема 515: добавить точку данных, чтобы показать последний раз, когда данные были загружены с сервера",
-        "pt": "Adaptador requer nod.js >= 22 agora\nver problema 534: correção de erros para a hora atual: o tempo termina no período de previsão\nver questão 515: casas decimais para temperatura adjurável entre 0 e 2 no administrador\nver problema 515: adicionar um ponto de dados para mostrar da última vez quando os dados foram baixados do servidor",
-        "nl": "Voor de adapter zijn node.js < 22 nu nodig\nzie nummer 534: foutoplossing voor het huidige uur: de tijd eindigt bij de prognoseperiode\nzie nummer 515: decimalen voor temperatuur tussen 0 en 2 in admin\nzie probleem 515: voeg een datapoint toe om te laten zien wanneer de gegevens van de server zijn gedownload",
-        "fr": "Adaptateur nécessite node.js >= 22 maintenant\nvoir le numéro 534: correction du bug pour l'heure actuelle: fin du temps à la période de prévision\nvoir numéro 515: décimales pour la température adjusable entre 0 et 2 en admin\nvoir le numéro 515: ajouter un point de données pour afficher la dernière fois quand les données ont été téléchargées du serveur",
-        "it": "Adattatore richiede node.js >= 22 ora\nvedi numero 534: correzione bug per l'ora corrente: il tempo termina al periodo di previsione\nvedi numero 515: punti decimali per temperatura riconoscibile tra 0 e 2 in admin\nvedi numero 515: aggiungi un datapoint per mostrare l'ultima volta quando i dati sono stati scaricati dal server",
-        "es": "Adaptador requiere node.js ю= 22 ahora\nver el número 534: corrección de errores para la hora actual: el tiempo termina en el período de previsión\nver número 515: lugares decimales para la temperatura adyuvable entre 0 y 2 en administración\nver número 515: añadir un punto de datos para mostrar la última vez cuando los datos fueron descargados desde el servidor",
-        "pl": "Adapter wymaga node.js > = 22\npatrz numer 534: naprawianie błędów dla bieżącej godziny: czas kończy się w okresie prognozowania\nzob. numer 515: miejsca dziesiętne dla temperatury adjowalnej od 0 do 2 w admin\nzobacz wydanie 515: dodaj punkt danych, aby pokazać ostatni raz, kiedy dane zostały pobrane z serwera",
-        "uk": "Адаптер вимагає node.js >= 22 тепер\nпереглянути питання 534: виправлення помилок за поточну годину: час закінчується в період прогнозування\nпереглянути проблему 515: десяткові місця для підвищення температури між 0 і 2 в адмінці\nпереглянути номер 515: додати точку даних, щоб показати останні час, коли дані було завантажено з сервера",
-        "zh-cn": "适配器需要节点.js 现在22\n参见第534期:当前时间的错误修正:预测时间结束\n参见第 515 期: 管理中0至2 之间的温度辅助性小数位数\n参见第 515 期: 添加一个数据点以显示上次从服务器下载数据的时间"
       }
     },
     "titleLang": {

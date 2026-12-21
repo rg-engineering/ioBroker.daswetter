@@ -1,6 +1,6 @@
 {
   "name": "iobroker.daswetter",
-  "version": "4.6.2",
+  "version": "4.6.3",
   "description": "ioBroker DasWetter.com Adapter",
   "author": {
     "name": "René G.",

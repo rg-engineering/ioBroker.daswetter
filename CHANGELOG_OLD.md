@@ -1,7 +1,10 @@
 # Older changes
+## 4.5.9 (2026-07-05)
+* (René) dependency updates and translations
+
+
 ## 4.5.6 (2026-06-17)
 * (René) see issue #574 and #571: state roles adapted
-
 
 ## 4.5.4 (2026-05-31)
 * (copilot) Adapter requires node.js >= 22 now
