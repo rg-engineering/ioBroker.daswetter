@@ -1,15 +1,15 @@
 {
     "name": "daswetter-admin",
-    "version": "4.6.1",
+    "version": "4.6.2",
     "private": true,
     "dependencies": {
         "@emotion/react": "^11.14.0",
         "@emotion/styled": "^11.14.1",
-        "@iobroker/gui-components": "^10.4.15",
-        "@iobroker/dm-gui-components": "^10.1.0",
-        "@iobroker/type-detector": "^6.2.0",
+        "@iobroker/gui-components": "^10.7.0",
+        "@iobroker/dm-gui-components": "^10.2.0",
+        "@iobroker/type-detector": "^6.3.1",
         "@mdi/js": "^7.4.47",
-        "@types/react": "^19.3.3",
+        "@types/react": "^19.3.4",
         "@types/react-dom": "^19.3.0",
         "@vitejs/plugin-react": "^6.3.1",
         "@yudiel/react-qr-scanner": "^2.6.0",
@@ -19,8 +19,8 @@
         "react-qr-code": "^2.2.0",
         "uuid": "^14.0.3",
         "vis-data": "^8.0.6",
-        "vis-network": "^10.1.7",
-        "vite": "^8.4.2"
+        "vis-network": "^10.3.1",
+        "vite": "^8.4.5"
     },
     "scripts": {
         "lint": "eslint -c eslint.config.mjs",
