@@ -77,8 +77,12 @@ A [widget for Vis-2](https://github.com/rg-engineering/ioBroker.vis-2-widgets-we
 
 <!--
   Placeholder for the next version (at the beginning of the line):
-  
+  ### **WORK IN PROGRESS**
 -->
+
+### **WORK IN PROGRESS**
+* (copilot) Improve tab and scrollbar visibility across themes; remove the unused tab animation wrapper.
+
 ### 4.6.3 (2026-12-21)
 * (René) dependency updates
 

@@ -58,13 +58,15 @@ const styles: Record<string, any> = {
         height: 'calc(100% - 64px - 48px - 20px - 38px)',
         overflow: 'auto',
     },
-    // The modern themes have a white (paper) AppBar and color the active tab themselves.
-    selected: (theme: IobTheme): React.CSSProperties =>
-        isModernTheme(theme) ? {} : { color: theme.palette.mode === 'dark' ? undefined : '#FFF !important' },
-    indicator: (theme: IobTheme): React.CSSProperties =>
-        isModernTheme(theme)
-            ? {}
-            : { backgroundColor: theme.palette.mode === 'dark' ? theme.palette.secondary.main : '#FFF' },
+    tab: (theme: IobTheme): React.CSSProperties => ({
+        color: isModernTheme(theme) ? theme.palette.text.secondary : theme.palette.primary.contrastText,
+    }),
+    selected: (theme: IobTheme): React.CSSProperties => ({
+        color: isModernTheme(theme) ? theme.palette.primary.main : theme.palette.primary.contrastText,
+    }),
+    indicator: (theme: IobTheme): React.CSSProperties => ({
+        backgroundColor: isModernTheme(theme) ? theme.palette.primary.main : theme.palette.secondary.main,
+    }),
 };
 
 const tabs: {
@@ -442,7 +444,11 @@ class App extends GenericApp<GenericAppProps, AppState> {
                             sx={{ flexDirection: 'row', alignItems: 'center' }}
                         >
                             <Tabs
-                                sx={{ flexGrow: 1, minWidth: 0, '&.Mui-indicator': styles.indicator }}
+                                sx={{
+                                    flexGrow: 1,
+                                    minWidth: 0,
+                                    '& .MuiTabs-indicator': styles.indicator(this.state.theme),
+                                }}
                                 indicatorColor="secondary"
                                 value={this.state.selectedTab || tabs[0].name}
                                 onChange={(_e, value) => {
@@ -455,7 +461,10 @@ class App extends GenericApp<GenericAppProps, AppState> {
                                 {tabs.map(tab => (
                                     <Tab
                                         value={tab.name}
-                                        sx={{ '&.Mui-selected': styles.selected }}
+                                        sx={{
+                                            ...styles.tab(this.state.theme),
+                                            '&.Mui-selected': styles.selected(this.state.theme),
+                                        }}
                                         label={
                                             tab.icon ? (
                                                 <>
@@ -500,13 +509,7 @@ class App extends GenericApp<GenericAppProps, AppState> {
 
                         </AppBar>
                         <div style={this.isIFrame ? styles.tabContentIFrame : styles.tabContent}>
-                            <div
-                                // a new key on every tab change plays the animation again
-                                key={this.state.selectedTab || tabs[0].name}
-                                className="daswetter-tab-enter"
-                            >
-                                {this.renderTab()}
-                            </div>
+                            {this.renderTab()}
                         </div>
                        
                         {this.renderError()}
