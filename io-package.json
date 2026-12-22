@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "daswetter",
-    "version": "4.6.3",
+    "version": "4.6.4",
     "news": {
+      "4.6.4": {
+        "en": "Improve tab and scrollbar visibility across themes; remove the unused tab animation wrapper.",
+        "de": "Bessere Sichtbarkeit von Tabs und Scrollleisten in allen Themen.",
+        "ru": "Улучшите видимость вкладок и полос прокрутки в разных темах; удалите неиспользуемую оболочку анимации вкладок.",
+        "pt": "Melhore a visibilidade da aba e da barra de rolagem dos temas; remova a capa não usada.",
+        "nl": "Verbeter de zichtbaarheid van tabbladen en schuifbalken in verschillende thema's; verwijder de ongebruikte animatiewrapper voor tabbladen.",
+        "fr": "Améliorez la visibilité des onglets et de la barre de défilement sur tous les thèmes ; supprimez l'animation.",
+        "it": "Migliora la visibilità di schede e barre di scorrimento tra i temi; rimuovi i tag inutilizzati.",
+        "es": "Mejore la visibilidad de pestañas y barras en los temas; elimine el envoltorio animado de pestañas",
+        "pl": "Popraw widoczność kart i paska przewijania w różnych motywach; usuń nieużywane opakowanie animacji kart.",
+        "uk": "Покращення видимості табуляції та смуги прокрутки в різних темах; видаліть невикористану обгортку анімації вкладок.",
+        "zh-cn": "提高各主题的选项卡和滚动条可见性；移除未使用的标签页动画封装。"
+      },
       "4.6.3": {
         "en": "dependency updates\nfixed some lint reported problems in admin",
         "de": "Updates zu Abhängigkeiten\nLint meldete Probleme im Admin",
