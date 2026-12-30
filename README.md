@@ -104,7 +104,7 @@ A [widget for Vis-2](https://github.com/rg-engineering/ioBroker.vis-2-widgets-we
 
 MIT License
 
-Copyright (c) 2017-2026 René G. <info@rg-engineering.eu>
+Copyright (c) 2017-2027 René G. <info@rg-engineering.eu>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
