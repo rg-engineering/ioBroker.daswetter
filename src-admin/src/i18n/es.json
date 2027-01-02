@@ -42,6 +42,5 @@
   "select a icon set": "Seleccionar conjunto de iconos",
   "show temperatures with 0 to 2 decimal places": "Mostrar temperaturas con 0 a 2 decimales",
   "useDailyForecast": "Usar pronóstico diario",
-  "useHourlyForecast": "usar pronóstico por hora",
-  "use_png_or_svg": "Utilice PNG en lugar de SVG"
+  "useHourlyForecast": "usar pronóstico por hora"
 }

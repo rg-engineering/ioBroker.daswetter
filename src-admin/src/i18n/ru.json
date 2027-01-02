@@ -42,6 +42,5 @@
   "select a icon set": "Выберите набор значков",
   "show temperatures with 0 to 2 decimal places": "Показывать температуру с точностью до 0 до 2 десятичных знаков.",
   "useDailyForecast": "Использовать ежедневный прогноз",
-  "useHourlyForecast": "использовать почасовой прогноз",
-  "use_png_or_svg": "Используйте PNG вместо SVG."
+  "useHourlyForecast": "использовать почасовой прогноз"
 }

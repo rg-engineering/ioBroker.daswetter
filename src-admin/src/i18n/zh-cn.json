@@ -42,6 +42,5 @@
   "select a icon set": "选择图标集",
   "show temperatures with 0 to 2 decimal places": "显示小数点后 0 至 2 位的温度",
   "useDailyForecast": "使用每日预测",
-  "useHourlyForecast": "使用每小时预测",
-  "use_png_or_svg": "使用 PNG 代替 SVG"
+  "useHourlyForecast": "使用每小时预测"
 }

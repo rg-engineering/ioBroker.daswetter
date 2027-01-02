@@ -42,6 +42,5 @@
   "select a icon set": "Wybierz zestaw ikon",
   "show temperatures with 0 to 2 decimal places": "Pokazuj temperatury z dokładnością do 0 do 2 miejsc po przecinku",
   "useDailyForecast": "Skorzystaj z dziennej prognozy",
-  "useHourlyForecast": "skorzystaj z prognozy godzinowej",
-  "use_png_or_svg": "Użyj PNG zamiast SVG"
+  "useHourlyForecast": "skorzystaj z prognozy godzinowej"
 }

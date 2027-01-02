@@ -42,6 +42,5 @@
   "select a icon set": "Виберіть набір значків",
   "show temperatures with 0 to 2 decimal places": "Показувати температури з 0 до 2 знаків після коми",
   "useDailyForecast": "Використовуйте щоденний прогноз",
-  "useHourlyForecast": "використовувати погодинний прогноз",
-  "use_png_or_svg": "Використовуйте PNG замість SVG"
+  "useHourlyForecast": "використовувати погодинний прогноз"
 }
