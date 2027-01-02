@@ -5,16 +5,16 @@
     "news": {
       "4.6.4": {
         "en": "Improve tab and scrollbar visibility across themes; remove the unused tab animation wrapper.",
-        "de": "Bessere Sichtbarkeit von Tabs und Scrollleisten in allen Themen.",
-        "ru": "Улучшите видимость вкладок и полос прокрутки в разных темах; удалите неиспользуемую оболочку анимации вкладок.",
-        "pt": "Melhore a visibilidade da aba e da barra de rolagem dos temas; remova a capa não usada.",
-        "nl": "Verbeter de zichtbaarheid van tabbladen en schuifbalken in verschillende thema's; verwijder de ongebruikte animatiewrapper voor tabbladen.",
-        "fr": "Améliorez la visibilité des onglets et de la barre de défilement sur tous les thèmes ; supprimez l'animation.",
-        "it": "Migliora la visibilità di schede e barre di scorrimento tra i temi; rimuovi i tag inutilizzati.",
-        "es": "Mejore la visibilidad de pestañas y barras en los temas; elimine el envoltorio animado de pestañas",
-        "pl": "Popraw widoczność kart i paska przewijania w różnych motywach; usuń nieużywane opakowanie animacji kart.",
-        "uk": "Покращення видимості табуляції та смуги прокрутки в різних темах; видаліть невикористану обгортку анімації вкладок.",
-        "zh-cn": "提高各主题的选项卡和滚动条可见性；移除未使用的标签页动画封装。"
+        "de": "Bessere Sichtbarkeit von Tabs und Scrollleisten in allen Themes; nicht verwendeter Animations-Wrapper der Tabs entfernt.",
+        "ru": "Улучшена видимость вкладок и полос прокрутки во всех темах; удалена неиспользуемая обёртка анимации вкладок.",
+        "pt": "Melhorada a visibilidade das abas e barras de rolagem em todos os temas; removido o wrapper de animação de abas não utilizado.",
+        "nl": "Betere zichtbaarheid van tabbladen en schuifbalken in alle thema's; ongebruikte animatiewrapper voor tabbladen verwijderd.",
+        "fr": "Meilleure visibilité des onglets et des barres de défilement dans tous les thèmes ; suppression du wrapper d'animation des onglets inutilisé.",
+        "it": "Migliorata la visibilità di schede e barre di scorrimento in tutti i temi; rimosso il wrapper di animazione delle schede non utilizzato.",
+        "es": "Mejorada la visibilidad de pestañas y barras de desplazamiento en todos los temas; eliminado el contenedor de animación de pestañas no utilizado.",
+        "pl": "Poprawiona widoczność kart i pasków przewijania we wszystkich motywach; usunięto nieużywany wrapper animacji kart.",
+        "uk": "Покращено видимість вкладок і смуг прокрутки в усіх темах; видалено невикористану обгортку анімації вкладок.",
+        "zh-cn": "改进了各主题中选项卡和滚动条的可见性；移除了未使用的选项卡动画封装。"
       },
       "4.6.3": {
         "en": "dependency updates\nfixed some lint reported problems in admin",
@@ -109,17 +109,17 @@
       "uk": "DasWetter.com"
     },
     "desc": {
-      "en": "reads weather forecast data from DasWetter.com. Different forecast models are available.",
-      "de": "liest Wettervorhersagedaten von DasWetter.com. Es stehen verschiedene Prognosemodelle zur Verfügung.",
-      "ru": "читает данные прогноза погоды от DasWetter.com. Доступны разные модели прогноза.",
-      "pt": "lê dados de previsão meteorológica do DasWetter.com. Diferentes modelos de previsão estão disponíveis.",
-      "nl": "leest weersvoorspellingsgegevens van DasWetter.com. Verschillende voorspellingsmodellen zijn beschikbaar.",
-      "fr": "lit les données météorologiques de DasWetter.com. Différents modèles de prévision sont disponibles.",
-      "it": "legge i dati delle previsioni del tempo da DasWetter.com. Sono disponibili diversi modelli di previsione.",
-      "es": "lee los datos del pronóstico del tiempo de DasWetter.com. Existen diferentes modelos de pronóstico disponibles.",
-      "pl": "czyta prognozy pogody z DasWetter.com. Dostępne są różne modele prognoz.",
-      "zh-cn": "从DasWetter.com读取天气预报数据。",
-      "uk": "читає дані прогнозу погоди з DasWetter.com. Доступні різні моделі прогнозу."
+      "en": "Reads daily and hourly weather forecasts from DasWetter.com (Meteored).",
+      "de": "Liest tägliche und stündliche Wettervorhersagen von DasWetter.com (Meteored).",
+      "ru": "Получает прогнозы погоды по дням и по часам с DasWetter.com (Meteored).",
+      "pt": "Obtém previsões do tempo diárias e horárias do DasWetter.com (Meteored).",
+      "nl": "Leest dagelijkse weersverwachtingen en verwachtingen per uur van DasWetter.com (Meteored).",
+      "fr": "Lit les prévisions météo quotidiennes et horaires de DasWetter.com (Meteored).",
+      "it": "Legge le previsioni meteo giornaliere e orarie da DasWetter.com (Meteored).",
+      "es": "Obtiene los pronósticos del tiempo diarios y por horas de DasWetter.com (Meteored).",
+      "pl": "Pobiera dzienne i godzinowe prognozy pogody z DasWetter.com (Meteored).",
+      "zh-cn": "从 DasWetter.com（Meteored）读取每日和逐小时天气预报。",
+      "uk": "Отримує прогнози погоди по днях і по годинах з DasWetter.com (Meteored)."
     },
     "platform": "Javascript/Node.js",
     "mode": "daemon",

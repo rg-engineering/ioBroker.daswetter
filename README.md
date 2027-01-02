@@ -48,8 +48,8 @@ of similar postcodes. The adapter then tries to find out the right weather stati
 If the nearest station was found a location hash is stored internally which is later used to request
 weather forecast data.
 At the moment only two paths are available
-* daily forcast
-The daily forecast provides general weather forcast data for the next 5 days
+* daily forecast
+The daily forecast provides general weather forecast data for the next 5 days
 
 * hourly forecast
 The hourly forecast provides a more detailed forecast for 24 hours of the current day
@@ -71,7 +71,7 @@ A [widget for Vis-2](https://github.com/rg-engineering/ioBroker.vis-2-widgets-we
 
 
 ## known issues
-* please create issues at [github](https://github.com/rg-engineering/ioBroker.daswetter/issues) if you find bugs or whish new features
+* please create issues at [github](https://github.com/rg-engineering/ioBroker.daswetter/issues) if you find bugs or wish new features
 
 ## Changelog
 
@@ -79,6 +79,11 @@ A [widget for Vis-2](https://github.com/rg-engineering/ioBroker.vis-2-widgets-we
   Placeholder for the next version (at the beginning of the line):
   ### **WORK IN PROGRESS**
 -->
+
+### **WORK IN PROGRESS**
+
+* (@Apollon77) Revised all texts and the translations
+
 ### 4.6.4 (2026-12-22)
 * (copilot) Improve tab and scrollbar visibility across themes; remove the unused tab animation wrapper.
 

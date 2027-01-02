@@ -1,5 +1,5 @@
 {
-    "Clear": "Clear",
+    "Clear": "Clear weather",
     "Clear sky": "Clear sky",
     "High clouds": "High clouds",
     "Scattered clouds": "Scattered clouds",
@@ -25,7 +25,7 @@
     "Freezing rain with partly cloudy sky": "Freezing rain with partly cloudy sky",
     "Freezing rain with cloudy sky": "Freezing rain with cloudy sky",
     "Rain and snow": "Rain and snow",
-    "Rain and snow with partly cloud sky": "Rain and snow with partly cloud sky",
+    "Rain and snow with partly cloud sky": "Rain and snow with partly cloudy sky",
     "Rain and snow with cloudy sky": "Rain and snow with cloudy sky",
     "Dust rain and snow": "Dust rain and snow",
     "Dust rain and snow with partly cloudy sky": "Dust rain and snow with partly cloudy sky",
@@ -39,9 +39,9 @@
     "Heavy rain": "Heavy rain",
     "Heavy rain with partly cloudy sky": "Heavy rain with partly cloudy sky",
     "Heavy rain with cloudy sky": "Heavy rain with cloudy sky",
-    "Heavy Rain and snow": "Heavy Rain and snow",
-    "Heavy Rain and snow with partly cloudy sky": "Heavy Rain and snow with partly cloudy sky",
-    "Heavy Rain and snow with cloudy sky": "Heavy Rain and snow with cloudy sky",
+    "Heavy Rain and snow": "Heavy rain and snow",
+    "Heavy Rain and snow with partly cloudy sky": "Heavy rain and snow with partly cloudy sky",
+    "Heavy Rain and snow with cloudy sky": "Heavy rain and snow with cloudy sky",
     "Heavy snow": "Heavy snow",
     "Heavy snow with partly cloudy sky": "Heavy snow with partly cloudy sky",
     "Heavy snow with cloudy sky": "Heavy snow with cloudy sky",
@@ -54,6 +54,6 @@
     "Thunderstorm with hail": "Thunderstorm with hail",
     "Thunderstorm with hail and partly cloudy sky": "Thunderstorm with hail and partly cloudy sky",
     "Thunderstorm with hail and cloudy sky": "Thunderstorm with hail and cloudy sky",
-    "Duststorm": "Duststorm",
+    "Duststorm": "Dust storm",
     "Blizzard": "Blizzard"
 }
